@@ -7,7 +7,7 @@ This project helps users track their stock investments, calculate individual sto
 ## 📌 Internship Information
 
 - **Organization:** CodeAlpha
-- **Internship Domain:** Python Development
+- **Internship Domain:** Python Programming
 - **Project:** Stock Portfolio Tracker
 - **Task:** Task 2
 
